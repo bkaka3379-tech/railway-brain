@@ -4,4 +4,4 @@ tls:
   key: /app/configs/key.pem
 auth:
   type: password
-  password: CHANGE_ME
+  password:onh isj
