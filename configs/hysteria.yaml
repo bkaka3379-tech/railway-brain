@@ -1,0 +1,7 @@
+listen: :443
+tls:
+  cert: /app/configs/cert.pem
+  key: /app/configs/key.pem
+auth:
+  type: password
+  password: CHANGE_ME
